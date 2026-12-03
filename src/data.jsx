@@ -19,7 +19,7 @@ export const profile = {
 export const terminal = [
   ['whoami', 'mohammad-mahdi — cce student @ antonine university'],
   ['cat skills.txt', 'c# · php/laravel · java · javascript · react · node'],
-  ['ls ./projects', 'nexus/  cinemate/  pos-system/'],
+  ['ls ./projects', 'aether/  watchwise/  careconnect/  nexus/  cinemate/  pos-system/'],
   ['echo $STATUS', 'seeking internship ✓'],
 ];
 
@@ -62,6 +62,32 @@ export const stack = [
 // image = real screenshot in /public/shots (optional)
 // thumb = fallback illustration when there's no image (see components/Thumbs.jsx)
 export const projects = [
+  {
+    title: 'Aether: AI Visual Assistant',
+    featured: true,
+    category: 'web',
+    thumb: 'dashboard',
+    image: 'shots/aether-dashboard.jpg',
+    url: 'https://github.com/ahmadshifo/Aether',
+    description: 'An AI visual assistant for blind and visually impaired people. The phone streams its camera, the user asks a question by voice and hears a short answer based on the real frames. I built the caregiver web dashboard and the AI backend: live camera, visual memory, question history, alerts and SOS. Team of three.',
+    tags: ['React', 'FastAPI', 'Python', 'OpenCV', 'WebRTC', 'MySQL'],
+  },
+  {
+    title: 'WatchWise',
+    category: 'web',
+    thumb: 'watchwise',
+    url: 'https://github.com/Ramykhb/WatchWise',
+    description: 'A movie and TV discovery platform with personalized recommendations, reviews, social profiles, collaborative movie nights, live discussion rooms and an AI assistant. A React SPA on top of a Laravel REST API with JWT auth and OAuth sign-in.',
+    tags: ['React', 'TypeScript', 'Laravel', 'PHP', 'TMDB API'],
+  },
+  {
+    title: 'CareConnect',
+    category: 'web',
+    thumb: 'careconnect',
+    url: 'https://github.com/Ramykhb/CareConnect',
+    description: 'Two ASP.NET Core MVC apps, for pet sitting and babysitting, linked through RabbitMQ for combined care. Bookings, Stripe card payments, SignalR chat, manager reports and AI sitter matching with Groq.',
+    tags: ['C#', 'ASP.NET Core', 'SQL Server', 'RabbitMQ', 'Stripe'],
+  },
   {
     title: 'Nexus',
     featured: true,

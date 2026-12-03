@@ -68,4 +68,60 @@ function Receipt() {
   );
 }
 
-export const thumbs = { dashboard: Dashboard, movies: Movies, receipt: Receipt };
+function WatchWise() {
+  const cards = [['#f472b6', 98], ['#a78bfa', 92], ['#22d3ee', 87]];
+  return (
+    <svg viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <rect width="400" height="225" fill="#160f24" />
+      <rect x="28" y="26" width="344" height="22" rx="11" fill="#231a36" />
+      <circle cx="44" cy="37" r="5" fill="none" stroke="#a78bfa" strokeWidth="2" />
+      <rect x="58" y="34" width="90" height="6" rx="3" fill="#6b5b8a" />
+      {cards.map(([c, m], i) => (
+        <g key={c}>
+          <rect x={40 + i * 112} y="64" width="96" height="110" rx="8" fill={c} opacity=".9" />
+          <rect x={48 + i * 112} y="72" width="40" height="14" rx="7" fill="#160f24" opacity=".75" />
+          <text x={54 + i * 112} y="83" fill="#e6ece9" fontFamily="monospace" fontSize="9">{m}%</text>
+          <rect x={40 + i * 112} y="182" width={[70, 56, 64][i]} height="7" rx="3.5" fill="#e6ece9" opacity=".8" />
+        </g>
+      ))}
+      <g transform="translate(300 160)">
+        <rect width="80" height="44" rx="10" fill="#0d1210" stroke="#4ade80" strokeOpacity=".6" />
+        <circle cx="16" cy="16" r="5" fill="#4ade80" />
+        <circle cx="30" cy="16" r="5" fill="#fbbf24" />
+        <circle cx="44" cy="16" r="5" fill="#22d3ee" />
+        <rect x="12" y="28" width="56" height="6" rx="3" fill="#5b7c6c" />
+      </g>
+    </svg>
+  );
+}
+
+function CareConnect() {
+  return (
+    <svg viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <rect width="400" height="225" fill="#0c1518" />
+      <rect x="30" y="34" width="130" height="156" rx="12" fill="#12201a" stroke="#4ade80" strokeOpacity=".4" />
+      <g fill="#4ade80">
+        <ellipse cx="95" cy="92" rx="18" ry="15" />
+        <circle cx="72" cy="68" r="7" /><circle cx="88" cy="60" r="7" /><circle cx="104" cy="60" r="7" /><circle cx="120" cy="68" r="7" />
+      </g>
+      <rect x="50" y="124" width="90" height="8" rx="4" fill="#e6ece9" opacity=".8" />
+      <rect x="50" y="142" width="60" height="6" rx="3" fill="#5b7c6c" />
+      <rect x="50" y="162" width="70" height="16" rx="8" fill="#4ade80" opacity=".25" />
+      <rect x="240" y="34" width="130" height="156" rx="12" fill="#11202a" stroke="#22d3ee" strokeOpacity=".4" />
+      <g fill="#22d3ee">
+        <circle cx="305" cy="76" r="20" />
+        <circle cx="297" cy="73" r="2.5" fill="#11202a" /><circle cx="313" cy="73" r="2.5" fill="#11202a" />
+        <path d="M297 83 q8 6 16 0" stroke="#11202a" strokeWidth="2.5" fill="none" strokeLinecap="round" />
+      </g>
+      <rect x="260" y="124" width="90" height="8" rx="4" fill="#e6ece9" opacity=".8" />
+      <rect x="260" y="142" width="60" height="6" rx="3" fill="#5b7c6c" />
+      <rect x="260" y="162" width="70" height="16" rx="8" fill="#22d3ee" opacity=".25" />
+      <path d="M166 100 H234" stroke="#fbbf24" strokeWidth="2" strokeDasharray="5 5" />
+      <path d="M226 94 l8 6 -8 6" stroke="#fbbf24" strokeWidth="2" fill="none" />
+      <path d="M174 120 l-8 6 8 6" stroke="#fbbf24" strokeWidth="2" fill="none" />
+      <path d="M166 126 H234" stroke="#fbbf24" strokeWidth="2" strokeDasharray="5 5" />
+    </svg>
+  );
+}
+
+export const thumbs = { dashboard: Dashboard, movies: Movies, receipt: Receipt, watchwise: WatchWise, careconnect: CareConnect };
