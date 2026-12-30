@@ -1,22 +1,31 @@
-<h1 align="center">Mohammad Mahdi Akhdar</h1>
-<p align="center">Frontend or full-stack engineer</p>
+# Mohammad Mahdi Akhdar — Portfolio
 
-<p align="center"><img src="./assets/galaxy.svg" width="100%" alt="Repository galaxy"></p>
+React + Vite portfolio with two mini-games (Bug Squash and Typing Race).
 
-<p align="center"><b>7</b> public repositories, <b>2,095</b> contributions in the last year, a longest streak of <b>108</b> days and <b>1</b> follower.</p>
+## Run it
 
-## Featured projects
+```bash
+npm install
+npm run dev
+```
 
-<a href="https://github.com/MhmdmahdiAkhdar/Nexus"><img src="./assets/projects.svg" width="100%" alt="watchwise, Aether CareConnect and Nexus"></a>
+## Edit content
 
-## Elements
+Everything you'd want to change — bio, stats, tech stack, projects, timeline,
+and your own game high scores — is in `src/data.jsx`.
+Replace `public/resume.pdf` with your latest CV.
 
-<img src="./assets/languages.svg" width="100%" alt="Language stack">
+## Build for hosting
 
-## Transmission
+```bash
+npm run build
+```
 
-<p align="center">
-  <a href="https://github.com/MhmdmahdiAkhdar"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://www.linkedin.com/in/mohammad-mahdi-akhdar-5576b82a2/"><img src="https://img.shields.io/badge/linkedin-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:mohammadmahdiakhdar@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-</p>
+Upload the `dist/` folder to GitHub Pages, Netlify or Vercel.
+
+## Structure
+
+- `src/components/` — page sections (Hero, About, Stack, Projects, Timeline, Play, Contact)
+- `src/games/` — Bug Squash, Typing Race and shared leaderboard/result UI
+- `src/hooks/` — scroll reveal, active nav tab, leaderboard storage
+- `legacy/index.html` — the original single-file version
